@@ -1,0 +1,7 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": ".",
+  "devCommand": "npx http-server . -p 3000",
+  "cleanUrls": true,
+  "trailingSlash": false
+}
