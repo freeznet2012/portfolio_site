@@ -1,0 +1,8 @@
+@use "variables" as *;
+.sidebar{position:fixed; top:24px; left:24px; bottom:24px; width:240px; background:$panel; border-radius:$radius; box-shadow:$shadow; padding:20px; display:flex; flex-direction:column; gap:16px}
+.brand{font-weight:800; letter-spacing:.5px}
+.nav{display:flex; flex-direction:column; gap:8px}
+.nav a{padding:10px 12px; border-radius:12px; color:$muted; border:1px solid transparent}
+.nav a.active, .nav a:hover{color:$text; background:rgba(255,255,255,.04); border-color:rgba(255,255,255,.06)}
+.socials{margin-top:auto; display:flex; gap:8px}
+.socials a{width:32px; height:32px; display:grid; place-items:center; background:rgba(255,255,255,.05); border-radius:999px; color:$text}

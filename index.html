@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Praveen Benny | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui'] },
+          colors: {
+            bg: '#141416', panel: '#1b1c1f', text: '#e8eaed', muted: '#9aa0a6', accent: '#7dd3fc'
+          },
+          borderRadius: { xl2: '18px' },
+          boxShadow: { panel: '0 10px 30px rgba(0,0,0,.35)' }
+        }
+      }
+    }
+  </script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-bg text-text font-sans">
+  <!-- Sidebar -->
+  <aside
+    class="fixed top-6 left-6 bottom-6 w-60 bg-panel/95 backdrop-blur rounded-xl2 shadow-panel p-5 hidden md:flex flex-col">
+    <div class="text-xl font-extrabold tracking-tight">Praveen</div>
+    <nav class="mt-4 space-y-1" id="sidebar-nav">
+      <a href="#home"
+        class="group flex items-center gap-3 px-3 py-2 rounded-lg text-muted hover:text-text hover:bg-white/5 active">
+        <span>Home</span>
+      </a>
+      <a href="#about"
+        class="group flex items-center gap-3 px-3 py-2 rounded-lg text-muted hover:text-text hover:bg-white/5">
+        <span>About</span>
+      </a>
+      <a href="#resume"
+        class="group flex items-center gap-3 px-3 py-2 rounded-lg text-muted hover:text-text hover:bg-white/5">
+        <span>Resume</span>
+      </a>
+      <a href="#portfolio"
+        class="group flex items-center gap-3 px-3 py-2 rounded-lg text-muted hover:text-text hover:bg-white/5">
+        <span>Portfolio</span>
+      </a>
+      <a href="#services"
+        class="group flex items-center gap-3 px-3 py-2 rounded-lg text-muted hover:text-text hover:bg-white/5">
+        <span>Services</span>
+      </a>
+      <a href="#contact"
+        class="group flex items-center gap-3 px-3 py-2 rounded-lg text-muted hover:text-text hover:bg-white/5">
+        <span>Contact</span>
+      </a>
+    </nav>
+    <div class="mt-auto flex gap-2 text-sm">
+      <a href="https://www.linkedin.com/in/praveenbenny"
+        class="w-8 h-8 grid place-items-center rounded-full bg-white/5 hover:bg-white/10" aria-label="LinkedIn">
+        <i data-lucide="linkedin" class="w-4 h-4"></i>
+      </a>
+      <a href="https://github.com/freeznet2012" class="w-8 h-8 grid place-items-center rounded-full bg-white/5 hover:bg-white/10"
+        aria-label="GitHub">
+        <i data-lucide="github" class="w-4 h-4"></i>
+      </a>
+      <a href="https://x.com/praveenbenny007" class="w-8 h-8 grid place-items-center rounded-full bg-white/5 hover:bg-white/10"
+        aria-label="Twitter">
+        <i data-lucide="twitter" class="w-4 h-4"></i>
+      </a>
+    </div>
+  </aside>
+
+  <main class="md:ml-72">
+    <!-- Hero -->
+    <section id="home" class="min-h-[80vh] grid md:grid-cols-[1.2fr_.8fr] items-center gap-10 p-8">
+      <div>
+        <h1 class="text-5xl md:text-7xl font-black tracking-tight">Praveen Benny</h1>
+        <h2 class="mt-2 text-2xl font-semibold"><span class="text-accent">Senior Full-Stack Engineer</span></h2>
+        <p class="mt-3 text-muted max-w-xl">Building clean, accessible products that blend thoughtful UX with reliable
+          engineering. Based in Bangalore, India.</p>
+        <div class="mt-5 flex gap-3">
+          <a href="#portfolio" class="px-5 py-3 rounded-full bg-white text-black font-semibold">View My Work</a>
+          <a href="#contact" class="px-5 py-3 rounded-full border border-white/20 font-semibold">Get In Touch</a>
+        </div>
+      </div>
+      <div class="rounded-2xl shadow-panel overflow-hidden max-w-md justify-self-center">
+        <!-- <img src="assets/images/profile.jpg" alt="Profile" class="w-full h-full object-cover"> -->
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="p-8">
+      <header class="text-center mb-6">
+        <h2 class="text-3xl font-extrabold">About</h2>
+        <div class="h-0.5 w-20 bg-white/70 mx-auto mt-2 rounded"></div>
+      </header>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-panel rounded-xl2 shadow-panel p-5">
+          <h3 class="text-xl font-bold">Praveen Benny</h3>
+          <p class="text-muted">Full-Stack Developer</p>
+          <ul class="mt-4 space-y-2 text-sm text-muted">
+            <li class="flex items-center gap-2">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+              <span>praveenvbenny@gmail.com</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="phone" class="w-4 h-4"></i>
+              <span>+91 892 1275 894</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="map-pin" class="w-4 h-4"></i>
+              <span>Bangalore, India</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="linkedin" class="w-4 h-4"></i>
+              <span>linkedin.com/in/praveenbenny</span>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <p class="text-muted">Experienced IT professional with 6+ years across .NET and Angular. I design scalable
+            architectures and deliver high-performance web apps in agile teams, with a focus on quality and business
+            impact.</p>
+          <div class="mt-4 grid grid-cols-3 gap-3">
+            <div class="bg-white/5 border border-white/10 rounded-xl p-3 text-center">
+              <div class="text-2xl font-extrabold">20+</div>
+              <div class="text-xs text-muted">Projects</div>
+            </div>
+            <div class="bg-white/5 border border-white/10 rounded-xl p-3 text-center">
+              <div class="text-2xl font-extrabold">7+ yrs</div>
+              <div class="text-xs text-muted">Experience</div>
+            </div>
+            <div class="bg-white/5 border border-white/10 rounded-xl p-3 text-center">
+              <div class="text-2xl font-extrabold">95%</div>
+              <div class="text-xs text-muted">Satisfaction</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume -->
+    <section id="resume" class="p-8">
+      <header class="text-center mb-6">
+        <h2 class="text-3xl font-extrabold">Resume</h2>
+        <div class="h-0.5 w-24 bg-white/70 mx-auto mt-2 rounded"></div>
+      </header>
+      <div class="grid lg:grid-cols-3 gap-6">
+        <div class="bg-panel rounded-xl2 shadow-panel p-5">
+          <h3 class="text-xl font-bold mb-3">Professional Summary</h3>
+          <p class="text-muted">Full-stack engineer specializing in ASP.NET Core, Angular, SQL, and cloud-native
+            services. Strong in team leadership, systems design, performance tuning, and data pipelines.</p>
+          <h4 class="mt-5 font-semibold">Technical Skills</h4>
+          <ul class="text-sm text-muted mt-2 space-y-1">
+            <li><span class="font-medium text-text">Languages:</span> C#, SQL, JavaScript/TypeScript, HTML/CSS, GraphQL
+            </li>
+            <li><span class="font-medium text-text">Frameworks:</span> Angular, ASP.NET/.NET Core, SignalR,
+              Jasmine/Karma</li>
+            <li><span class="font-medium text-text">DBMS:</span> SQL Server, MySQL, Vertica, T-SQL</li>
+            <li><span class="font-medium text-text">Tools:</span> Visual Studio, Docker, Jira, Git, Storybook, Postman,
+              GitLab CI/CD, Kubernetes</li>
+          </ul>
+          <h4 class="mt-5 font-semibold">Skills</h4>
+          <div class="space-y-3 mt-2">
+            <div>
+              <div class="flex justify-between text-sm"><span>.NET Core</span><span>90%</span></div>
+              <div class="h-2 bg-white/10 rounded">
+                <div class="h-2 bg-accent rounded" style="width:90%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between text-sm"><span>Angular</span><span>85%</span></div>
+              <div class="h-2 bg-white/10 rounded">
+                <div class="h-2 bg-accent rounded" style="width:85%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between text-sm"><span>SQL/T-SQL</span><span>90%</span></div>
+              <div class="h-2 bg-white/10 rounded">
+                <div class="h-2 bg-accent rounded" style="width:90%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between text-sm"><span>Architecture</span><span>80%</span></div>
+              <div class="h-2 bg-white/10 rounded">
+                <div class="h-2 bg-accent rounded" style="width:80%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="lg:col-span-2 bg-panel rounded-xl2 shadow-panel p-5">
+          <h3 class="text-xl font-bold mb-4">Experience</h3>
+          <ol class="experience-list relative pl-6 space-y-6 ">
+            
+            <li class="border-s border-white/10 pl-6 space-y-6 relative">
+              <div class="absolute -left-[5px] top-[0.3rem] w-2.5 h-2.5 rounded-full bg-accent"></div>
+              <div class="company" style="font-size: 1.5rem;">Hashedin by Deloitte</div>
+              <div class="role-group">
+                <div class="role-entry">
+                  <div class="company-role" style="display: flex; justify-content: space-between; align-items: baseline;">
+                    <div class="role" style="flex: 1;">Engineering Manager &amp; IC</div>
+                    <div class="dates text-xs text-muted" style="white-space: nowrap; margin-left: auto;">Feb 2025 &ndash; Present</div>
+                  </div>
+                  <p class="text-muted mt-1">Leading migration of a tax automation platform to the parent identity
+                    system, including user migration and auth integration. Hands-on ownership of critical services.</p>
+                </div>
+              </div>
+            </li>
+
+            <li class="border-s border-white/10 pl-6 space-y-6 relative">
+              <div class="absolute -left-[5px] top-[0.3rem] w-2.5 h-2.5 rounded-full bg-accent"></div>
+              <div class="company" style="font-size: 1.5rem;">CareStack</div>
+              <div class="role-group">
+                <div class="role-entry">
+                  <div class="company-role" style="display: flex; justify-content: space-between; align-items: baseline;">
+                    <div class="role" style="flex: 1;">Staff Engineer / Lead</div>
+                    <div class="dates text-xs text-muted" style="white-space: nowrap; margin-left: auto;">Dec 2022 &ndash; Jan 2025</div>
+                  </div>
+                  <ul class="list-disc ms-4 text-muted text-sm mt-1 space-y-1">
+                    <li>Led a 7-member team building referral management &amp; reporting.</li>
+                    <li>Designed REST APIs with ASP.NET Core; microservices + scalable infra.</li>
+                    <li>Deployed services on Kubernetes via Helm; CI/CD with GitLab.</li>
+                    <li>Built .NET ETL tooling for MySQL &ndash; Vertica; optimized T-SQL procs.</li>
+                    <li>Implemented MySQL replication in Azure; improved Patient Miner throughput 15%.</li>
+                    <li>Created custom feature toggles; mentored devs and drove reviews.</li>
+                  </ul>
+                </div>
+                <div class="role-entry" style="margin-top: 2rem;">
+                  <div class="company-role" style="display: flex; justify-content: space-between; align-items: baseline;">
+                    <div class="role" style="flex: 1;">Full-Stack Developer</div>
+                    <div class="dates text-xs text-muted" style="white-space: nowrap; margin-left: auto;">Jun 2018 &ndash; Nov 2022</div>
+                  </div>
+                  <ul class="list-disc ms-4 text-muted text-sm mt-1 space-y-1">
+                    <li>Reporting &amp; analytics apps; SPA frontends with Angular.</li>
+                    <li>REST APIs with ASP.NET Core; GraphQL interface with HotChocolate.</li>
+                    <li>Optimized queries using indexes/hints; DB redesign and warehousing.</li>
+                    <li>Data migration projects delivering week-scale onboarding.</li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+          </ol>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="p-8">
+      <header class="text-center mb-6">
+        <h2 class="text-3xl font-extrabold">Portfolio</h2>
+        <div class="h-0.5 w-24 bg-white/70 mx-auto mt-2 rounded"></div>
+      </header>
+      <div class="flex gap-2 justify-center mb-6 text-sm" id="filters">
+        <button class="px-4 py-2 rounded-full bg-white text-black font-semibold" data-filter="all">All</button>
+        <button class="px-4 py-2 rounded-full border border-white/20" data-filter="web">Web</button>
+        <button class="px-4 py-2 rounded-full border border-white/20" data-filter="ui">UI</button>
+        <button class="px-4 py-2 rounded-full border border-white/20" data-filter="data">Data</button>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5" id="portfolio-grid">
+        <!-- placeholders -->
+        <div class="rounded-xl2 bg-panel aspect-[4/3] grid place-items-center text-muted" data-tags="web ui">Placeholder
+        </div>
+        <div class="rounded-xl2 bg-panel aspect-[4/3] grid place-items-center text-muted" data-tags="data">Placeholder
+        </div>
+        <div class="rounded-xl2 bg-panel aspect-[4/3] grid place-items-center text-muted" data-tags="web">Placeholder
+        </div>
+        <div class="rounded-xl2 bg-panel aspect-[4/3] grid place-items-center text-muted" data-tags="ui">Placeholder
+        </div>
+        <div class="rounded-xl2 bg-panel aspect-[4/3] grid place-items-center text-muted" data-tags="web data">
+          Placeholder</div>
+        <div class="rounded-xl2 bg-panel aspect-[4/3] grid place-items-center text-muted" data-tags="ui">Placeholder
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="p-8">
+      <header class="text-center mb-6">
+        <h2 class="text-3xl font-extrabold">Services</h2>
+        <div class="h-0.5 w-24 bg-white/70 mx-auto mt-2 rounded"></div>
+      </header>
+      <div class="grid md:grid-cols-3 gap-5">
+        <div class="rounded-xl2 bg-panel p-5 shadow-panel hover:-translate-y-0.5 transition">
+          <h3 class="font-semibold">Web Apps</h3>
+          <p class="text-muted text-sm mt-1">SPA/SSR using .NET + Angular/React.</p>
+        </div>
+        <div class="rounded-xl2 bg-panel p-5 shadow-panel hover:-translate-y-0.5 transition">
+          <h3 class="font-semibold">UI Systems</h3>
+          <p class="text-muted text-sm mt-1">Design systems, Storybook, tokens.</p>
+        </div>
+        <div class="rounded-xl2 bg-panel p-5 shadow-panel hover:-translate-y-0.5 transition">
+          <h3 class="font-semibold">Data & ETL</h3>
+          <p class="text-muted text-sm mt-1">Pipelines, warehousing, performance.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="p-8">
+      <header class="text-center mb-6">
+        <h2 class="text-3xl font-extrabold">Contact</h2>
+        <div class="h-0.5 w-24 bg-white/70 mx-auto mt-2 rounded"></div>
+      </header>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="rounded-xl2 bg-panel p-6 shadow-panel">
+          <h3 class="font-semibold">Contact Info</h3>
+          <p class="text-muted mt-2">Bangalore, India</p>
+          <p class="text-muted">+91 892 1275 894</p>
+          <p class="text-muted">praveenvbenny@gmail.com</p>
+        </div>
+        <form class="rounded-xl2 bg-panel p-6 shadow-panel" id="contact-form">
+          <div class="grid sm:grid-cols-2 gap-3">
+            <input id="name" name="name" class="bg-black/40 border border-white/10 rounded-lg px-3 py-2" placeholder="Your Name" required />
+            <input id="email" name="email" type="email" class="bg-black/40 border border-white/10 rounded-lg px-3 py-2" placeholder="Your Email"
+              required />
+          </div>
+          <input id="subject" name="subject" class="bg-black/40 border border-white/10 rounded-lg px-3 py-2 w-full mt-3" placeholder="Subject" />
+          <textarea id="message" name="message" class="bg-black/40 border border-white/10 rounded-lg px-3 py-2 w-full mt-3" rows="5"
+            placeholder="Message" required></textarea>
+          <button class="mt-4 px-5 py-3 rounded-full bg-white text-black font-semibold" type="submit">Send
+            Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // Scroll spy + smooth scroll
+    const links = Array.from(document.querySelectorAll('#sidebar-nav a'));
+    const sections = Array.from(document.querySelectorAll('main section'));
+    let ignoreObserverUntil = 0;
+    const io = new IntersectionObserver((entries) => {
+      if (Date.now() < ignoreObserverUntil) return;
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
+        }
+      })
+    }, { rootMargin: '-45% 0px -45% 0px', threshold: 0.01 });
+    sections.forEach(s => io.observe(s));
+
+    links.forEach(a => {
+      a.addEventListener('click', (ev) => {
+        const href = a.getAttribute('href');
+        if (href && href.startsWith('#')) {
+          ev.preventDefault();
+          const target = document.querySelector(href);
+          if (target) {
+            links.forEach(l => l.classList.remove('active'));
+            a.classList.add('active');
+            ignoreObserverUntil = Date.now() + 900;
+            window.scrollTo({ top: target.offsetTop - 16, behavior: 'smooth' });
+          }
+        }
+      })
+    })
+
+    // Portfolio filtering
+    const grid = document.getElementById('portfolio-grid');
+    const buttons = document.querySelectorAll('#filters button');
+    buttons.forEach(btn => btn.addEventListener('click', () => {
+      buttons.forEach(b => b.classList.remove('bg-white', 'text-black', 'font-semibold'));
+      btn.classList.add('bg-white', 'text-black', 'font-semibold');
+      const f = btn.dataset.filter;
+      grid.querySelectorAll('[data-tags]').forEach(card => {
+        const tags = card.dataset.tags.split(' ');
+        const show = f === 'all' || tags.includes(f);
+        card.classList.toggle('hidden', !show);
+      })
+    }))
+
+    // Contact form handling
+    const contactForm = document.getElementById('contact-form');
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      
+      const formData = new FormData(contactForm);
+      const data = {
+        name: formData.get('name'),
+        email: formData.get('email'),
+        subject: formData.get('subject'),
+        message: formData.get('message')
+      };
+
+      // Show loading state
+      const submitBtn = contactForm.querySelector('button[type="submit"]');
+      const originalText = submitBtn.textContent;
+      submitBtn.textContent = 'Sending...';
+      submitBtn.disabled = true;
+
+      try {
+        // Option 1: Email service (EmailJS, Formspree, etc.)
+        await sendEmail(data);
+        
+        // Success feedback
+        showNotification('Message sent successfully!', 'success');
+        contactForm.reset();
+      } catch (error) {
+        console.error('Error sending message:', error);
+        showNotification('Failed to send message. Please try again.', 'error');
+      } finally {
+        // Reset button
+        submitBtn.textContent = originalText;
+        submitBtn.disabled = false;
+      }
+    });
+
+    // Email sending function using Web3Forms
+    async function sendEmail(data) {
+      const formData = new FormData();
+      formData.append('access_key', '0399d2d2-3a00-4102-8eb8-69f28807ced9');
+      formData.append('name', data.name);
+      formData.append('email', data.email);
+      formData.append('subject', data.subject || 'Portfolio Contact');
+      formData.append('message', data.message);
+      formData.append('from_name', data.name);
+      formData.append('replyto', data.email);
+
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        body: formData
+      });
+
+      if (!response.ok) {
+        throw new Error('Failed to send message');
+      }
+
+      return response.json();
+    }
+
+    // Notification system
+    function showNotification(message, type = 'info') {
+      const notification = document.createElement('div');
+      notification.className = `fixed top-4 right-4 z-50 px-4 py-3 rounded-lg text-white max-w-sm transform translate-x-full transition-transform duration-300 ${
+        type === 'success' ? 'bg-green-600' : type === 'error' ? 'bg-red-600' : 'bg-blue-600'
+      }`;
+      notification.textContent = message;
+      
+      document.body.appendChild(notification);
+      
+      // Animate in
+      setTimeout(() => notification.classList.remove('translate-x-full'), 100);
+      
+      // Remove after 5 seconds
+      setTimeout(() => {
+        notification.classList.add('translate-x-full');
+        setTimeout(() => notification.remove(), 300);
+      }, 5000);
+    }
+  </script>
+  <script>function initIcons() { if (window.lucide && typeof lucide.createIcons === "function") { lucide.createIcons(); } else { setTimeout(initIcons, 50); } } if (document.readyState === "loading") { document.addEventListener("DOMContentLoaded", initIcons); } else { initIcons(); }</script>
+  `n
+</body>
+
+</html>

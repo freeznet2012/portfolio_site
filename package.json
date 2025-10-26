@@ -1,0 +1,18 @@
+{
+    "name":  "portfolio_site",
+    "version":  "1.0.0",
+    "main":  "index.js",
+    "scripts":  {
+                    "watch":  "sass --watch styles/main.scss styles/main.css",
+                    "build":  "sass styles/main.scss styles/main.css --no-source-map"
+                },
+    "keywords":  [
+
+                 ],
+    "author":  "",
+    "license":  "ISC",
+    "description":  "",
+    "devDependencies":  {
+                            "sass":  "^1.93.2"
+                        }
+}
